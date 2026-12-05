@@ -1,0 +1,15 @@
+# Environnements
+node_modules/
+.env
+.env.*
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
